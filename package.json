@@ -6,5 +6,9 @@
     },
     "dependencies": {
         "firebase-admin": "^12.0.0"
+    },
+    "scripts": {
+        "test": "node --test tests/*.test.cjs",
+        "test:sesi": "SLOW=1 node --test tests/server.test.cjs"
     }
 }
